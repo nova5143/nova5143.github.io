@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文字幕中文子母三区四区五区_字幕分区指南与观看说明_字幕资源整理</title>
+<meta name="description" content="星幕字幕站整理中文字幕与中文子母资源，提供三区四区五区字幕分区说明、时间轴优化、术语规范与观看指引，帮助用户快速找到合适的中文字幕资源。">
+<meta name="keywords" content="中文字幕,中文子母,三区四区五区,字幕分区,字幕资源,双语字幕,字幕校对">
+<meta property="og:title" content="星幕字幕站 | 中文字幕与三区四区五区导览">
+<meta property="og:description" content="中文字幕、中文子母与三区四区五区字幕分区的整理说明与观看指引。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b5ef0;
+  --brand-dark:#1c3fb0;
+  --accent:#ff7a45;
+  --ink:#16203a;
+  --ink-soft:#4b5875;
+  --line:#dfe5f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;font-weight:800;
+  font-size:clamp(1.05rem,1.4vw + .7rem,1.35rem);letter-spacing:.02em;color:var(--ink);
+}
+.logo span.mark{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#6f8cff);color:#fff;font-size:.85rem;flex:none;
+}
+.toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .7rem;font-size:.95rem;font-weight:600;color:var(--ink);cursor:pointer;
+}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:10px;color:var(--ink-soft);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e7edff;color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+@media (max-width:860px){
+  .toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;animation:drop .22s ease}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem}
+  nav.main a{padding:.7rem .8rem}
+}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1000px 500px at 88% -10%,#5a7cff 0%,transparent 60%),
+             linear-gradient(135deg,#1b2a4e,#2b5ef0 65%,#2f7bd6);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-16vw;width:48vw;height:48vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.2vw + .6rem,2.9rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd7a8}
+.hero p.lead{font-size:clamp(1rem,.6vw + .9rem,1.12rem);color:#dce6ff;margin:0 0 1.4rem;max-width:44ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .7rem;border-radius:999px;font-size:.85rem;font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(6,14,40,.4);border:1px solid rgba(255,255,255,.22)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,1.8vw + .7rem,2rem);margin:0 0 .5rem;line-height:1.3}
+.sec-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.4rem}
+
+.grid{display:grid;gap:clamp(1rem,2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(22,32,58,.13);border-color:#c4d3ff}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{color:var(--ink-soft);margin:0 0 .8rem;font-size:.96rem}
+.tag{
+  display:inline-block;background:#eef2ff;color:var(--brand-dark);border-radius:999px;
+  padding:.14rem .62rem;font-size:.78rem;font-weight:700;margin-right:.3rem;
+}
+.icon-round{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8eeff,#dbe5ff);color:var(--brand-dark);
+  font-weight:800;font-size:1rem;margin-bottom:.7rem;
+}
+
+.zone-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,2vw,1.4rem)}
+@media (max-width:820px){.zone-row{grid-template-columns:1fr}}
+.zone{
+  border-radius:var(--radius);padding:1.5rem 1.4rem;color:#fff;position:relative;overflow:hidden;
+  min-height:210px;display:flex;flex-direction:column;justify-content:space-between;
+  transition:transform .22s ease,filter .22s;
+}
+.zone:hover{transform:translateY(-6px) scale(1.01);filter:saturate(1.12)}
+.z3{background:linear-gradient(140deg,#2b5ef0,#4f83ff)}
+.z4{background:linear-gradient(140deg,#0f8f8a,#2fb8a8)}
+.z5{background:linear-gradient(140deg,#8a3ffc,#b57bff)}
+.zone .num{font-size:2.4rem;font-weight:800;line-height:1;opacity:.9}
+.zone h3{margin:.4rem 0 .4rem;font-size:1.2rem}
+.zone p{margin:0;color:rgba(255,255,255,.9);font-size:.92rem}
+.zone ul{margin:.8rem 0 0;padding-left:1.1rem;font-size:.9rem;color:rgba(255,255,255,.92)}
+
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;align-items:center}
+.filters button{
+  font-family:inherit;font-size:.88rem;font-weight:700;cursor:pointer;
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:all .18s;
+}
+.filters button:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filters button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;font-family:inherit;font-size:.96rem;padding:.65rem 1rem;
+  border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:3px solid #c6d5ff;border-color:var(--brand)}
+.search-box button{
+  font-family:inherit;font-weight:700;font-size:.92rem;padding:.65rem 1.2rem;border-radius:12px;
+  border:none;background:var(--brand);color:#fff;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.hint{color:var(--ink-soft);font-size:.88rem;margin:0 0 1rem}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+.list-card{display:flex;flex-direction:column;gap:.6rem}
+.list-card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.list-card h3{font-size:1.02rem;margin:0}
+.meta{font-size:.82rem;color:#8a95ad}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.act{
+  font-family:inherit;font-size:.84rem;font-weight:700;cursor:pointer;background:#fff;
+  border:1px solid var(--line);border-radius:10px;padding:.36rem .7rem;color:var(--ink-soft);
+  transition:all .18s;display:inline-flex;align-items:center;gap:.32rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:#f2f6ff}
+.act.saved{background:#e8f7ef;border-color:#8ed9b0;color:#127a45}
+.act.liked{background:#fff0e8;border-color:#ffc3a3;color:#c04d10}
+
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+  background:none;border:none;padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4f7ff}
+.faq-q .chev{transition:transform .22s;color:var(--brand);flex:none}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+@media (max-width:720px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2vw + .7rem,1.8rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+.timeline{border-left:3px solid #d8e1ff;margin:0;padding:0 0 0 1.4rem;list-style:none}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e6ecff;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.timeline .date{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.04em}
+
+.cta{
+  background:linear-gradient(135deg,#1b2a4e,#2b5ef0);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,4vw,3rem);display:flex;gap:1.6rem;flex-wrap:wrap;
+  align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .5rem;color:#fff;font-size:clamp(1.3rem,1.6vw + .8rem,1.9rem)}
+.cta p{margin:0;color:#d8e2ff;max-width:52ch}
+.cta .btn-primary:hover{box-shadow:0 12px 30px rgba(0,0,0,.3)}
+
+footer.site{background:#131c33;color:#a9b6d4;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.9rem}
+footer.site a{color:#c3cfe8}
+footer.site a:hover{color:#fff}
+.copy{border-top:1px solid #26314f;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+#toTop{
+  position:fixed;right:5vw;bottom:5vh;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(43,94,240,.42);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+#toast{
+  position:fixed;left:50%;bottom:12vh;transform:translate(-50%,20px);
+  background:#16203a;color:#fff;padding:.65rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,20,40,.55);display:none;align-items:center;justify-content:center;
+  z-index:80;padding:4vw;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;font-size:1.2rem}
+.modal p,.modal li{color:var(--ink-soft);font-size:.95rem}
+.modal ul{padding-left:1.2rem}
+.modal .close{
+  float:right;border:none;background:#eef2ff;color:var(--brand-dark);border-radius:10px;
+  width:34px;height:34px;font-size:1.05rem;cursor:pointer;font-weight:800;
+}
+.modal .close:hover{background:#dbe5ff}
+.modal .playlist li{margin-bottom:.5rem}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"星幕字幕站",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"整理中文字幕与中文子母资源，说明三区四区五区字幕分区的差异、校对流程与观看指引。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="星幕字幕站 首页">
+      <span class="mark">星</span>星幕字幕站
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" data-nav>字幕分区概览</a></li>
+        <li><a href="#zones" data-nav>三区四区五区</a></li>
+        <li><a href="#library" data-nav>字幕资源库</a></li>
+        <li><a href="#quality" data-nav>字幕质量</a></li>
+        <li><a href="#guide" data-nav>观看指引</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-badges">
+          <span class="badge">中文字幕</span>
+          <span class="badge">中文子母</span>
+          <span class="badge">三区 · 四区 · 五区</span>
+        </div>
+        <h1>读懂<em>中文字幕</em>与中文子母，理清三区四区五区</h1>
+        <p class="lead">星幕字幕站长期整理中文字幕、中文子母材料与分区分档说明，把三区、四区、五区的差异、适用场景和筛选方法讲清楚，让你少走弯路，快速定位适合自己的字幕资源。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">查看分区说明</a>
+          <a class="btn btn-ghost" href="#library">进入字幕资源库</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="影院银幕前的观影场景，用于说明中文字幕与中文子母在影视观看中的作用" width="1000" height="667" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">About Subtitles</div>
+        <h2>中文字幕、中文子母与分区体系，到底在讲什么</h2>
+        <p>很多观众第一次接触三区、四区、五区这类说法时，容易把它们当成画质标签。实际上，这一体系更像一套资源整理与分级归档的口径：它描述的是字幕文件的来源档位、校对深度与适用人群。理解这一点，后面的筛选就轻松得多。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="icon-round">中</div>
+          <h3>中文字幕的三种形态</h3>
+          <p>常见形态包括内嵌硬字幕、外挂字幕文件与软字幕封装。硬字幕无需设置但无法逐句调整；外挂字幕灵活可改，适合多设备同步；软字幕则兼顾便携与可关闭。三者在中文子母资源流转中被长期并存使用。</p>
+          <span class="tag">硬字幕</span><span class="tag">外挂字幕</span><span class="tag">软字幕</span>
+        </article>
+        <article class="card reveal">
+          <div class="icon-round">区</div>
+          <h3>为什么会有分区档位</h3>
+          <p>同一部作品的字幕往往有多个版本：机器初译、人工润色、术语校对、母语母版复检。分区档位正是把这些版本按完整度排列，帮助观众按自己的需求快速取舍，也方便字幕组追溯修订记录。</p>
+          <span class="tag">档位</span><span class="tag">修订记录</span>
+        </article>
+        <article class="card reveal">
+          <div class="icon-round">校</div>
+          <h3>中文子母的校对价值</h3>
+          <p>中文子母强调在翻译之外补齐排版、标点、人名统一与专有名词表。经过这层处理的字幕，长句断行更自然，双行显示不会顶边，阅读节奏更接近母语观看体验。</p>
+          <span class="tag">断行</span><span class="tag">术语表</span><span class="tag">阅读节奏</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="zones">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Zone System</div>
+        <h2>三区、四区、五区：字幕分档的差别与选择</h2>
+        <p>三区、四区、五区并不是好坏排序，而是三种不同取向的归档标准。三区偏基础可用，四区偏完整规范，五区偏母版精修与特殊场景适配。选之前先问自己要看什么、用什么设备、能否接受手动调时间轴。</p>
+      </div>
+      <div class="zone-row">
+        <article class="zone z3 reveal">
+          <div>
+            <div class="num">03</div>
+            <h3>三区 · 基础可用档</h3>
+          </div>
+          <div>
+            <p>以完整表达为先，翻译通顺、时间轴准确，适合日常追剧与快速观看。</p>
+            <ul>
+              <li>更新速度快，覆盖面广</li>
+              <li>单语为主，可快速切换</li>
+              <li>适合移动端与投屏</li>
+            </ul>
+          </div>
+        </article>
+        <article class="zone z4 reveal">
+          <div>
+            <div class="num">04</div>
+            <h3>四区 · 完整规范档</h3>
+          </div>
+          <div>
+            <p>在三区基础上完成断行、标点与人名统一，阅读舒适度明显提升。</p>
+            <ul>
+              <li>双行限制与安全边距处理</li>
+              <li>专有名词表逐条对齐</li>
+              <li>适合长篇文章与剧集连看</li>
+            </ul>
+          </div>
+        </article>
+        <article class="zone z5 reveal">
+          <div>
+            <div class="num">05</div>
+            <h3>五区 · 母版精修档</h3>
+          </div>
+          <div>
+            <p>面向母语审校与特殊排版场景，字幕层次、特效对位与音画节奏逐一复核。</p>
+            <ul>
+              <li>母语复检与语感打磨</li>
+              <li>特效字幕与歌词对位</li>
+              <li>适合研究与字幕组存档</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="hint" style="margin-top:1.2rem">提示：同一部影片的三区、四区、五区版本可能存在台词措辞差异，属于正常现象，建议结合术语表比对后再决定保留哪一版。</p>
+    </div>
+  </section>
+
+  <section id="library" style="background:#eef2fb">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Subtitle Library</div>
+        <h2>字幕资源库：按分区筛选与收藏</h2>
+        <p>下面的条目是星幕字幕站整理的中文字幕、中文子母资源卡片。你可以按关键字搜索，也可以点击分区标签筛选；喜欢的内容可收藏，方便之后回来查看。</p>
+      </div>
+
+      <div class="search-box reveal">
+        <input type="search" id="searchInput" placeholder="搜索片名、语言、分区，例如：四区 纪录片" aria-label="搜索字幕资源">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="hint" id="resultHint">当前共显示 8 条字幕资源。</p>
+
+      <div class="filters reveal" role="group" aria-label="按分区筛选">
+        <button type="button" class="active" data-filter="all">全部</button>
+        <button type="button" data-filter="三区">三区</button>
+        <button type="button" data-filter="四区">四区</button>
+        <button type="button" data-filter="五区">五区</button>
+      </div>
+
+      <div class="grid grid-3" id="cardList">
+        <article class="card list-card" data-zone="四区" data-key="深海纪录片 双语 海洋 生态">
+          <div class="top">
+            <h3>深海生态纪录片 · 双语字幕</h3>
+            <span class="tag">四区</span>
+          </div>
+          <p class="meta">中文 / 英文 双语 · 时长 98 分钟 · 2026-11 更新</p>
+          <p>海洋科考题材，术语密度高。四区版本补齐了生物名称的中英文对照，双行断行按安全边距处理，长时间观看不易疲劳。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">128</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card list-card" data-zone="三区" data-key="都市剧 日常 生活 快速 追剧">
+          <div class="top">
+            <h3>都市生活剧 · 中文单语</h3>
+            <span class="tag">三区</span>
+          </div>
+          <p class="meta">中文单语 · 剧集 24 集 · 2026-10 更新</p>
+          <p>口语对白为主，三区版本更新快，时间轴跟随剧集发布节奏，适合移动端快速追剧，字幕文件体积小、兼容性广。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">96</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card list-card" data-zone="五区" data-key="动画电影 特效 歌词 母版 精修">
+          <div class="top">
+            <h3>动画电影 · 特效字幕母版</h3>
+            <span class="tag">五区</span>
+          </div>
+          <p class="meta">中文 / 日文 双语 · 时长 112 分钟 · 2026-09 更新</p>
+          <p>包含片头片尾歌词与特效对位，五区版本对拟声词与角色口吻逐句复核，适合字幕组存档与二次学习参考。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">241</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card list-card" data-zone="四区" data-key="人文讲座 公开课 术语 长句 断行">
+          <div class="top">
+            <h3>城市人文公开课 · 长句断行优化</h3>
+            <span class="tag">四区</span>
+          </div>
+          <p class="meta">中文单语 · 讲座 12 场 · 2026-08 更新</p>
+          <p>讲座语速偏快、长句多，四区版本对视听断句做了专门处理，标点统一为全角，专有名词在首次出现时补充了简短注释。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">73</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card list-card" data-zone="三区" data-key="体育赛事 现场 解说 应急">
+          <div class="top">
+            <h3>体育赛事回顾 · 现场解说字幕</h3>
+            <span class="tag">三区</span>
+          </div>
+          <p class="meta">中文单语 · 剪辑 8 段 · 2026-12 更新</p>
+          <p>解说语速极高，三区版本优先保证实时可读，牺牲少量修辞细节换取阅读速度，适合回看与集锦剪辑使用。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">54</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card list-card" data-zone="五区" data-key="经典电影 母语 审校 语感 老片">
+          <div class="top">
+            <h3>经典修复电影 · 母语审校字幕</h3>
+            <span class="tag">五区</span>
+          </div>
+          <p class="meta">中文单语 · 时长 134 分钟 · 2026-07 更新</p>
+          <p>老片修复版伴随大量时代用语，五区版本邀请母语审校逐场过稿，保留了原片语气层次，同时替换了过期表达。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">187</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card list-card" data-zone="四区" data-key="科幻剧 术语 设定 双语 校对">
+          <div class="top">
+            <h3>科幻剧集 · 设定术语表对照</h3>
+            <span class="tag">四区</span>
+          </div>
+          <p class="meta">中文 / 英文 双语 · 剧集 10 集 · 2026-10 更新</p>
+          <p>世界观专有名词密集，四区版本附带术语表，角色称谓与装置名称跨集统一，双语上下行不会互相遮挡。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">162</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card list-card" data-zone="三区" data-key="美食短片 生活 节日 快速">
+          <div class="top">
+            <h3>城市美食短片 · 日常字幕包</h3>
+            <span class="tag">三区</span>
+          </div>
+          <p class="meta">中文单语 · 短片 15 部 · 2026-11 更新</p>
+          <p>生活类短内容，三区版本以清晰易读为目标，菜品名称与食材用料翻译直白，适合边看边查、即时分享给朋友。</p>
+          <div class="actions">
+            <button class="act" data-like>👍 <span class="num">45</span></button>
+            <button class="act" data-save>☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有匹配的字幕资源，换个关键词，或者切换到“全部”分区再试试。</div>
+    </div>
+  </section>
+
+  <section id="quality">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <div class="eyebrow">Quality Standard</div>
+          <h2>从初译到母版：中文字幕的四道质量关口</h2>
+          <p>中文字幕的质量并不是靠感觉判断，而是有一套可复用的流程。星幕字幕站把每一档中文字幕与中文子母资源都按四道关口核验，再决定它进入三区、四区还是五区。</p>
+          <p>第一道关口是语义完整，确保没有漏译与错译；第二道是时间轴贴合，逐句核对入点出点；第三道是版式规范，处理双行断行、安全边距与标点；第四道是母语审校，检查语感是否自然、人物口吻是否统一。</p>
+          <div class="stat-grid">
+            <div class="stat"><b>4</b><span>质量关口</span></div>
+            <div class="stat"><b>3</b><span>分区档位</span></div>
+            <div class="stat"><b>12</b><span>通用术语表</span></div>
+            <div class="stat"><b>98%</b><span>时间轴贴合度</span></div>
+          </div>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="字幕编辑人员在电脑前校对中文字幕时间轴与断行的场景" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#eef2fb">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Viewing Guide</div>
+        <h2>观看与使用指引：三步找到合适的中文字幕</h2>
+        <p>选字幕其实和选座位很像，先确定场景，再确定档位，最后确认设备兼容。下面这套流程来自星幕字幕站积累的日常使用经验，适用于大多数中文子母与三区四区五区资源。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <h3><span class="date">STEP 01</span> 先确定观看场景</h3>
+          <p>手机通勤、平板追剧、客厅投屏、电脑连看，这四种场景对字号、行数与刷新速度的要求不同。移动端更适合三区单语，长时连看建议四区双语，研究或存档再考虑五区母版。</p>
+        </li>
+        <li>
+          <h3><span class="date">STEP 02</span> 再比对分区差异</h3>
+          <p>同一作品中文字幕在三区四区五区之间，常见差别在断行位置、人名译法与注释密度。建议先看十句关键对白，快速判断哪一版更符合自己的阅读习惯。</p>
+        </li>
+        <li>
+          <h3><span class="date">STEP 03</span> 最后检查设备兼容</h3>
+          <p>外挂字幕需确认编码格式与播放器的加载顺序；软字幕要检查语言轨道是否被默认关闭；硬字幕则注意画面裁切是否遮挡底部文字。手机端还要留意系统安全区。</p>
+        </li>
+        <li>
+          <h3><span class="date">STEP 04</span> 反馈与修订闭环</h3>
+          <p>发现错字、时间轴漂移或术语前后不一致时，可以通过下方入口提交反馈。星幕字幕站会把反馈汇总到下一轮修订，并在版本说明中标注修改条目。</p>
+        </li>
+      </ol>
+      <div class="hero-actions reveal" style="margin-top:1.6rem">
+        <button class="btn btn-primary" id="openProject">查看字幕组收录规范</button>
+        <button class="btn" id="copyLink" style="border:1px solid var(--line);color:var(--brand-dark);background:#fff">复制本页链接</button>
+        <button class="btn" id="shareBtn" style="border:1px solid var(--line);color:var(--brand-dark);background:#fff">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于中文字幕与分区体系的常见问题</h2>
+        <p>整理后台用户提问频率最高的几个问题，涉及中文子母的区别、三区四区五区的适用人群以及文件兼容处理。</p>
+      </div>
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button">中文字幕和中文子母有什么不同？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>中文字幕强调译文本身，中文子母更强调整套呈现，包括排版、标点、断行、术语统一与阅读节奏。简单说，中文字幕解决“说得对不对”，中文子母解决“看得顺不顺”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">三区、四区、五区是按质量排序的吗？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>不是强弱排序，而是取向差异。三区偏基础可用、更新快；四区偏完整规范、阅读舒适；五区偏母版精修与研究存档。选哪一档取决于观看场景，而不是数字大小。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么同一作品会有多个中文字幕版本？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>常见原因是翻译批次不同、术语表更新、断行策略调整以及母语审校介入。不同版本在三区四区五区之间流转，属于字幕组的正常修订轨迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">手机观看时字幕显示不全怎么办？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>先检查播放器的字幕字号与底部安全区设置，再确认是否开启了双行显示。若使用外挂字幕，可以尝试把文件重命名为与视频一致，并调整加载顺序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何向星幕字幕站提交勘误？<span class="chev">⌄</span></button>
+          <div class="faq-a"><p>请记录片名、分区档位、时间码与原文，通过页面底部的反馈说明联系整理人员。每一条有效反馈都会进入下一轮校对清单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2>让每一次观看，都配上准确又顺眼的中文字幕</h2>
+          <p>星幕字幕站持续整理中文字幕、中文子母与三区四区五区分档资源，把校对细节沉淀成可复用的方法。收藏本页，随时回来查看最新分区说明与资源更新。</p>
+        </div>
+        <button class="btn btn-primary" id="openJoin">加入字幕整理协作</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>星幕字幕站</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem">一个专注中文字幕、中文子母资源整理与三区四区五区分档说明的独立站点，内容以校对方法与观看指引为核心。</p>
+      </div>
+      <div>
+        <h3>分区指南</h3>
+        <ul>
+          <li><a href="#zones">三区基础档说明</a></li>
+          <li><a href="#zones">四区规范档说明</a></li>
+          <li><a href="#zones">五区母版档说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源入口</h3>
+        <ul>
+          <li><a href="#library">字幕资源库</a></li>
+          <li><a href="#quality">字幕质量标准</a></li>
+          <li><a href="#guide">观看与使用指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">设备兼容检查</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 星幕字幕站 · 中文字幕与中文子母资源整理</span>
+      <span>页面更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">字幕组收录规范</h3>
+    <div id="modalBody">
+      <p>星幕字幕站对进入三区、四区、五区的中文字幕资源执行统一收录规范，核心条目如下：</p>
+      <ul>
+        <li>译文完整，无整句缺失与明显错译</li>
+        <li>时间轴与画面动作偏差控制在两帧以内</li>
+        <li>双行字幕需处理断行，避免词义割裂</li>
+        <li>人名、机构与专有名词统一进入术语表</li>
+        <li>五区母版需完成母语审校并保留修订记录</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 滚动显现 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var rev = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); rev.unobserve(en.target); }
+      });
+    }, {threshold:.12});
+    reveals.forEach(function(el){ rev.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 搜索 + 分区筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .list-card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filters button'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyState = document.getElementById('emptyState');
+  var resultHint = document.getElementById('resultHint');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var kw = currentKeyword.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var zone = card.getAttribute('data-zone');
+      var text = (card.textContent + ' ' + card.getAttribute('data-key')).toLowerCase();
+      var okZone = (currentFilter === 'all' || zone === currentFilter);
+      var okKw = (!kw || text.indexOf(kw) !== -1);
+      var show = okZone && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+    resultHint.textContent = '当前共显示 ' + shown + ' 条字幕资源' + (currentFilter === 'all' ? '' : '（' + currentFilter + '）') + (kw ? '，关键词“' + currentKeyword + '”' : '') + '。';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    currentKeyword = searchInput.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    currentKeyword = searchInput.value;
+    applyFilter();
+    if(currentKeyword.trim()) toast('已按“' + currentKeyword.trim() + '”筛选字幕资源');
+    else toast('已显示全部字幕资源');
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('[data-like]');
+    var saveBtn = card.querySelector('[data-save]');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('.num');
+        var n = parseInt(numEl.textContent, 10);
+        var liked = likeBtn.classList.toggle('liked');
+        numEl.textContent = liked ? n + 1 : n - 1;
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        toast(saved ? '已加入收藏，稍后可在资源库查看状态' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(o){ o.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('openProject').addEventListener('click', function(){
+    openModal('字幕组收录规范', document.getElementById('modalBody') ? document.getElementById('modalBody').innerHTML : '');
+  });
+  document.getElementById('openJoin').addEventListener('click', function(){
+    openModal('加入字幕整理协作', '<p>星幕字幕站欢迎熟悉中文字幕校对的伙伴参与资源整理，协作方向包括三区时间轴核对、四区断行与术语统一、五区母语审校。</p><ul><li>提交方式：附上片名与分区档位</li><li>校对范围：逐句比对与修订记录</li><li>反馈通道：见页面底部说明</li></ul><p>我们会在版本更新说明中标注参与校对的人员与修订条目。</p>');
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制到剪贴板'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'星幕字幕站 · 中文字幕与三区四区五区导览', url: window.location.href})
+        .then(function(){ toast('分享已发出'); })
+        .catch(function(){ toast('已取消分享'); });
+    } else {
+      toast('可复制页面链接，分享给同样在看中文字幕的朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
