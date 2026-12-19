@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帐中香金银花露_东方花露香氛_清润随身香露</title>
+<meta name="description" content="帐中香金银花露是东方花露香氛品牌，专注金银花蒸馏与帐中香调，提供清润香露、空间喷雾与礼盒，适用于卧室、书房与差旅场景。">
+<meta name="keywords" content="帐中香金银花露,金银花露,东方香氛,花露香水,卧室香氛">
+<meta property="og:title" content="帐中香金银花露_东方花露香氛_清润随身香露">
+<meta property="og:description" content="帐中香金银花露，以金银花鲜花蒸馏为基底，融合帐中香调，带来清润柔和的东方香气。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f5f;
+  --brand-deep:#1d4a3f;
+  --brand-soft:#dcefe8;
+  --accent:#c9a24a;
+  --ink:#1f2b28;
+  --ink-2:#4a5a55;
+  --line:#dbe4e0;
+  --bg:#f6f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,74,63,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem, var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#eaf7f1,#2f6f5f 72%);
+  box-shadow:0 0 0 3px rgba(47,111,95,.12);
+  flex:none;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;color:var(--brand-deep);display:none;
+}
+.main-nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--brand-deep);color:#fff;padding:.5rem 1rem;border-radius:999px;
+  font-size:.9rem;white-space:nowrap;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 82% 12%, rgba(201,162,74,.20), transparent 62%),
+    linear-gradient(160deg,#eaf6f0 0%, #f6f9f7 55%, #eef4ef 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand);background:rgba(47,111,95,.10);padding:.28rem .8rem;border-radius:999px;
+}
+h1{
+  font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:.9rem 0 .8rem;
+  color:var(--brand-deep);font-weight:800;letter-spacing:.01em;
+}
+.hero-lead{font-size:1.03rem;color:var(--ink-2);max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;border:1px solid transparent;transition:all .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,95,.25)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-8px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-2);
+  max-width:76%;
+}
+.hero-badge strong{color:var(--brand-deep)}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);margin:.4rem 0 .5rem;color:var(--brand-deep);font-weight:800;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(47,111,95,.35)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.6rem;
+}
+
+/* product */
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.product-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e8f1ec}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.product:hover .product-img img{transform:scale(1.06)}
+.product-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body h3{margin:0;font-size:1.06rem;color:var(--brand-deep)}
+.product-price{color:var(--accent);font-weight:800;font-size:1.05rem}
+.product-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.product-foot{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem;align-items:center}
+.like{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35rem .75rem;
+  font-size:.85rem;color:var(--ink-2);transition:all .2s;
+}
+.like:hover{border-color:var(--brand);color:var(--brand)}
+.like.is-liked{background:#fdeaea;border-color:#f0b9b9;color:#c0392b}
+.fav{
+  margin-left:auto;background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .75rem;font-size:.85rem;color:var(--ink-2);transition:all .2s;
+}
+.fav:hover{border-color:var(--accent);color:var(--accent)}
+.fav.is-faved{background:#fdf6e5;border-color:#e6cf94;color:#a67c1f}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.94rem;
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,95,.15)}
+.chip{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-result{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* notes list */
+.notes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.note-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.note-item h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-deep)}
+.note-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.note-meta{margin-top:.7rem;font-size:.78rem;color:#7a8b85;display:flex;gap:.9rem;flex-wrap:wrap}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.step-num{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* review */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.review p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+.review-foot{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.avatar{width:38px;height:38px;border-radius:50%;object-fit:cover;background:var(--brand-soft)}
+.review-foot strong{font-size:.9rem;color:var(--brand-deep)}
+.review-foot span{font-size:.8rem;color:#7a8b85}
+.review-actions{margin-left:auto;display:flex;gap:.5rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;color:var(--brand-deep);font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.is-open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* cta band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),#2f6f5f 70%,#3d8471);
+  color:#eaf6f0;border-radius:22px;padding:2.4rem 2rem;
+  display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.band h2{margin:0 0 .5rem;color:#fff;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.band p{margin:0;color:#cfe6dc;max-width:44rem}
+.band .btn-ghost{background:#fff;border-color:#fff}
+
+/* footer */
+.site-footer{background:#173c33;color:#cfe6dc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin:0 0 .7rem;letter-spacing:.05em}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-brand p{font-size:.88rem;color:#a9c8bd;margin:.5rem 0 0;max-width:26rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb2a6;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:0;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(23,60,51,.95);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .product-grid,.grid-3,.steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .notes{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .main-nav.is-open{display:flex}
+  .main-nav a{padding:.7rem .8rem}
+  .header-cta{display:none}
+  .grid-3,.grid-2,.product-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .band{padding:1.8rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="帐中香金银花露 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      帐中香金银花露
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <a href="#origin">香源</a>
+      <a href="#products">香露系列</a>
+      <a href="#scene">使用场景</a>
+      <a href="#craft">工艺</a>
+      <a href="#reviews">口碑</a>
+      <a href="#faq">问答</a>
+    </nav>
+    <a class="header-cta" href="#products">查看系列</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">东方花露 · 清润日常</span>
+        <h1 id="heroTitle">帐中香金银花露，一室清润的东方香气</h1>
+        <p class="hero-lead">
+          帐中香金银花露以当日采摘的金银花鲜花为香源，经低温循环蒸馏保留花瓣清甜，再以木香、白檀与少量青草气息收束，
+          形成干净、通透、不张扬的东方香调。它既可以喷在床帐与枕畔，也能随身携带，让清润的香气陪你度过卧室、书房与出行的每一天。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览香露系列</a>
+          <a class="btn btn-ghost" href="#craft">了解蒸馏工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12 年</strong><span>金银花原料合作种植</span></div>
+          <div class="stat"><strong>48 小时</strong><span>鲜花采摘到蒸馏完成</span></div>
+          <div class="stat"><strong>6 支装</strong><span>本草配方检测留样</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1602928321679-560bb453f190?auto=format&fit=crop&w=900&q=80"
+             alt="帐中香金银花露清透香液与新鲜金银花花瓣的静物陈列" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">
+          <strong>帐中香金银花露 · 清润香型</strong><br>卧室与书房的轻量香氛选择
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ORIGIN -->
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">香源</span>
+        <h2 id="originTitle">金银花的清甜，决定了帐中香金银花露的底色</h2>
+        <p>
+          金银花开在初夏的清晨，花瓣细长、香气清冽，带一点蜜意与青叶感的回甘。品牌在山地种植区与农户建立长期合作，
+          坚持清晨采摘、低温运抵、当日入罐，减少香气在运输中的散失，让帐中香金银花露的每一滴都保留鲜活的花香轮廓。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">原料</span>
+          <h3>清晨采摘的花瓣</h3>
+          <p>金银花在日出前后香气最饱满，采摘后四小时内进入预处理车间，避免高温与挤压，保留花蜜感与清透的青草尾韵。</p>
+        </article>
+        <article class="card">
+          <span class="tag">水质</span>
+          <h3>低矿物蒸馏水</h3>
+          <p>蒸馏用水经过多级软化与过滤，降低矿物质对香气的干扰，使帐中香金银花露入口般的清冽感更加干净利落。</p>
+        </article>
+        <article class="card">
+          <span class="tag">香调</span>
+          <h3>三段式东方香调</h3>
+          <p>前调是金银花与柑橘的明亮，中调转入柔和的白花与淡茶香，尾调以白檀与雪松收束，留香温和不压人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="productsTitle" style="background:#eef4f0;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">香露系列</span>
+        <h2 id="productsTitle">帐中香金银花露 · 随身与空间香氛系列</h2>
+        <p>从 15ml 随身装到 100ml 空间喷雾，再到适合馈赠的礼盒，帐中香金银花露以统一的清润香调覆盖不同使用尺度。点击“喜欢”或“收藏”可记录你的偏好。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索香型或规格，如：喷雾、礼盒、随身" aria-label="搜索香露产品">
+        <button class="chip is-on" data-filter="all">全部</button>
+        <button class="chip" data-filter="随身">随身装</button>
+        <button class="chip" data-filter="空间">空间喷雾</button>
+        <button class="chip" data-filter="礼盒">礼盒</button>
+      </div>
+      <p class="filter-result" id="filterResult">共 6 款产品</p>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-tags="随身 清润">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=700&q=80"
+                 alt="帐中香金银花露15ml随身装，玻璃瓶身配银色喷头" loading="lazy" width="700" height="525">
+          </div>
+          <div class="product-body">
+            <h3>帐中香金银花露 · 随身装 15ml</h3>
+            <p class="product-price">￥128</p>
+            <p>小容量玻璃瓶身，便于放入包袋。适合通勤、差旅与临时提神，香气清透，喷洒三下即可覆盖手腕与颈部。</p>
+            <div class="product-foot">
+              <button class="like" data-count="186">♡ 喜欢 186</button>
+              <button class="fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="空间 清润">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=700&q=80"
+                 alt="帐中香金银花露100ml空间喷雾，白色雾化喷头配简约标签" loading="lazy" width="700" height="525">
+          </div>
+          <div class="product-body">
+            <h3>帐中香金银花露 · 空间喷雾 100ml</h3>
+            <p class="product-price">￥268</p>
+            <p>细雾喷头均匀释放香气，适用于床帐、窗帘与书房角落。留香时长约三至四小时，适合睡前与阅读时使用。</p>
+            <div class="product-foot">
+              <button class="like" data-count="243">♡ 喜欢 243</button>
+              <button class="fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="礼盒 清润">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=700&q=80"
+                 alt="帐中香金银花露双支礼盒，内含随身装与空间喷雾" loading="lazy" width="700" height="525">
+          </div>
+          <div class="product-body">
+            <h3>帐中香金银花露 · 双支礼盒</h3>
+            <p class="product-price">￥468</p>
+            <p>15ml 随身装与 100ml 空间喷雾组合，附赠棉麻收纳袋。礼盒以淡绿色主调呈现，适合节日与探访馈赠。</p>
+            <div class="product-foot">
+              <button class="like" data-count="315">♡ 喜欢 315</button>
+              <button class="fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="随身 助眠">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80"
+                 alt="帐中香金银花露助眠滚珠款，细长瓶身便于睡前涂抹" loading="lazy" width="700" height="525">
+          </div>
+          <div class="product-body">
+            <h3>帐中香金银花露 · 滚珠款 10ml</h3>
+            <p class="product-price">￥98</p>
+            <p>滚珠设计适合睡前涂抹于手腕与耳后，香气浓度柔和，便于控制用量，适合对喷雾敏感的人群。</p>
+            <div class="product-foot">
+              <button class="like" data-count="158">♡ 喜欢 158</button>
+              <button class="fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="空间 助眠">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"
+                 alt="帐中香金银花露床帐香氛补充装，家庭装大容量瓶身" loading="lazy" width="700" height="525">
+          </div>
+          <div class="product-body">
+            <h3>帐中香金银花露 · 床帐补充装 300ml</h3>
+            <p class="product-price">￥398</p>
+            <p>家庭装大容量，可搭配雾化器或分装瓶使用。适合卧室与客房长期维持清润氛围，经济耐用。</p>
+            <div class="product-foot">
+              <button class="like" data-count="204">♡ 喜欢 204</button>
+              <button class="fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="礼盒 随身">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=700&q=80"
+                 alt="帐中香金银花露四季小样礼盒，四支不同香型并排陈列" loading="lazy" width="700" height="525">
+          </div>
+          <div class="product-body">
+            <h3>帐中香金银花露 · 四季小样礼盒</h3>
+            <p class="product-price">￥218</p>
+            <p>四支 5ml 小样，分别对应春絮、夏花、秋露、冬藏四款清润香型，适合初次尝试与朋友分享。</p>
+            <div class="product-foot">
+              <button class="like" data-count="271">♡ 喜欢 271</button>
+              <button class="fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">使用场景</span>
+        <h2 id="sceneTitle">在卧室、书房与旅途中，帐中香金银花露的三种呼吸方式</h2>
+        <p>香气的价值在于与生活节奏相合。帐中香金银花露不追求浓烈存在感，而是以清润的层次陪伴不同场景。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">卧室</span>
+          <h3>床帐与枕畔的安心感</h3>
+          <p>睡前在帐帘内侧轻喷两下，金银花的清甜会随时间逐渐转为白檀的温润。香气不厚重，不会在夜间造成压迫感，适合需要安静入睡的节奏。建议在睡前三十分钟使用，让前调的明亮先散去，留下中后调的柔和。</p>
+        </article>
+        <article class="card">
+          <span class="tag">书房</span>
+          <h3>午后阅读时的清醒</h3>
+          <p>在书桌一侧的书签与纸页旁轻喷一次，青草与淡茶香会帮助注意力收拢。帐中香金银花露的香气扩散速度慢，不会抢占阅读本身的安静氛围，反而让翻页的动作更从容。</p>
+        </article>
+        <article class="card">
+          <span class="tag">差旅</span>
+          <h3>陌生房间的熟悉气息</h3>
+          <p>随身装可带上飞机与列车，入住酒店后在枕头两侧喷洒少量，熟悉的清润香气能缓解环境变化带来的不适，让短暂停留的地方也拥有一致的气味记忆。</p>
+        </article>
+        <article class="card">
+          <span class="tag">衣橱</span>
+          <h3>织物的轻淡留香</h3>
+          <p>在棉麻衣物或床品边缘轻喷，帐中香金银花露会随布料的褶皱缓慢释放。注意与浅色面料保持一定距离，避免局部水痕。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craftTitle" style="background:#eef4f0;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">工艺</span>
+        <h2 id="craftTitle">从鲜花到香露，帐中香金银花露的四道工序</h2>
+        <p>香气的清透来自对温度与时间的克制。品牌以稳定的批次管理，让每一支帐中香金银花露都保持可预期的表现。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>精选与预处理</h3>
+          <p>金银花鲜花经人工挑拣，去除枝叶与杂质，"当日入罐"以减少香气氧化。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>低温循环蒸馏</h3>
+          <p>以低温循环蒸馏工艺缓慢提取，保留花瓣的鲜活清甜与青草尾韵。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>香调复配</h3>
+          <p>按比例加入白檀、雪松与淡茶香，使香气从明亮过渡到柔和，层次自然。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>静置与灌装</h3>
+          <p>静置陈化后过滤灌装，每批次留样检测，确保帐中香金银花露品质一致。</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>批次透明</h3>
+          <p>瓶身标注采摘批次与灌装日期，便于追溯每一支帐中香金银花露的生产记录。</p>
+        </article>
+        <article class="card">
+          <h3>低敏思路</h3>
+          <p>配方减少高挥发刺激成分，优先选用温和的香溶剂，降低对呼吸道与皮肤的负担。</p>
+        </article>
+        <article class="card">
+          <h3>可回收包装</h3>
+          <p>瓶身为可回收玻璃材质，外盒使用无塑封装，减少香氛产品包装带来的浪费。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">口碑</span>
+        <h2 id="reviewsTitle">使用者的真实反馈，关于帐中香金银花露的日常</h2>
+        <p>来自卧室、书房与差旅场景的体验记录，帮助你判断这款清润香露是否适合自己。</p>
+      </div>
+      <div class="grid-2">
+        <article class="review">
+          <p>“第一次用帐中香金银花露是在梅雨季，房间容易有潮气。喷在床帐内侧后，清甜的花香里带一点青叶感，干燥又清爽，睡前十分钟闻到很安心。”</p>
+          <div class="review-foot">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="用户林女士的头像" loading="lazy" width="120" height="120">
+            <strong>林女士</strong><span>· 杭州 · 卧室场景</span>
+            <div class="review-actions">
+              <button class="like" data-count="57">♡ 喜欢 57</button>
+            </div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“上班常带 15ml 随身装，午休后在工位手腕喷一下，花香很快就散成淡淡的木头味，不影响同事，也不刺鼻，是我用过的金银花露里最舒服的。”</p>
+          <div class="review-foot">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="用户陈先生的头像" loading="lazy" width="120" height="120">
+            <strong>陈先生</strong><span>· 成都 · 通勤场景</span>
+            <div class="review-actions">
+              <button class="like" data-count="42">♡ 喜欢 42</button>
+            </div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“买的是双支礼盒送朋友，拆开后配色很雅致。她说把空间喷雾放在书房，读书时能闻到很淡的茶香，比香薰机更方便，也不用频繁加水。”</p>
+          <div class="review-foot">
+            <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="用户周女士的头像" loading="lazy" width="120" height="120">
+            <strong>周女士</strong><span>· 南京 · 礼赠场景</span>
+            <div class="review-actions">
+              <button class="like" data-count="36">♡ 喜欢 36</button>
+            </div>
+          </div>
+        </article>
+        <article class="review">
+          <p>“常出差，住酒店最怕陌生味道。睡前在枕边喷一点帐中香金银花露，熟悉的清润气息一出来，整个人就放松了，第二天行李里也留有淡淡花香。”</p>
+          <div class="review-foot">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="用户赵女士的头像" loading="lazy" width="120" height="120">
+            <strong>赵女士</strong><span>· 广州 · 差旅场景</span>
+            <div class="review-actions">
+              <button class="like" data-count="49">♡ 喜欢 49</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" aria-labelledby="notesTitle" style="background:#eef4f0;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">资讯</span>
+        <h2 id="notesTitle">帐中香金银花露的近期动态与使用小记</h2>
+        <p>品牌在原料、工艺与使用方式上的持续记录，帮助你更了解清润香氛的日常价值。</p>
+      </div>
+      <div class="notes">
+        <article class="note-item">
+          <h3>初夏采摘季：金银花鲜花到罐时间再压缩</h3>
+          <p>今年与山地种植区的合作进一步优化了采收流程，鲜花从采摘到进罐的时间缩短到四小时内，帐中香金银花露的前调明亮度有明显提升。</p>
+          <div class="note-meta"><span>2026 年 11 月</span><span>原料动态</span></div>
+        </article>
+        <article class="note-item">
+          <h3>空间喷雾的新用法：窗帘与书签轻喷</h3>
+          <p>在窗帘上缘与书签表面轻喷少量帐中香金银花露，香气会随空气流动缓慢释放，适合不习惯使用香薰机的家庭环境。</p>
+          <div class="note-meta"><span>2026 年 10 月</span><span>使用指南</span></div>
+        </article>
+        <article class="note-item">
+          <h3>低温循环蒸馏工艺的批次一致性说明</h3>
+          <p>通过固定温度曲线与批次留样检测，帐中香金银花露在不同生产周期之间保持相对稳定的香气结构，减少批次差异带来的体验波动。</p>
+          <div class="note-meta"><span>2026 年 9 月</span><span>工艺记录</span></div>
+        </article>
+        <article class="note-item">
+          <h3>随身装与滚珠款的选择建议</h3>
+          <p>喜欢清淡扩散感的用户可优先选择空间喷雾，对喷雾敏感或希望控制用量的人群更适合滚珠款，帐中香金银花露在两种形态下保持同一香调基调。</p>
+          <div class="note-meta"><span>2026 年 8 月</span><span>选购参考</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">问答</span>
+        <h2 id="faqTitle">关于帐中香金银花露的常见问题</h2>
+        <p>点击问题展开答案，了解香型、使用方式与保存条件。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">帐中香金银花露的香调会不会太甜？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。金银花本身带一点蜜意，但调香时加入了青草与淡茶香平衡，尾调以白檀和雪松收束，整体指向清润而非浓甜，适合不喜欢厚重甜香的人群。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以直接喷在皮肤上吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>随身装与滚珠款可用于手腕、耳后等小面积部位，建议先在手臂内侧试用。空间喷雾更推荐用于床帐、窗帘与织物边缘，避免直接大量喷在面部。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">帐中香金银花露开封后能保存多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议开封后一年内使用完毕，存放在阴凉避光处，避免高温与阳光直射。玻璃瓶身利于保持香气稳定，滚珠款使用后请及时旋紧瓶盖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孕妇与婴幼儿家庭可以使用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>帐中香金银花露配方偏向温和，但特殊人群对香气的耐受度差异较大。建议在小范围试用后使用，婴幼儿房间不建议直接喷洒，可改为在衣柜或窗帘处少量使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何组合购买更划算？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>卧室长期使用可选择床帐补充装搭配空间喷雾，差旅较多可选随身装与滚珠款组合，需要馈赠时双支礼盒或四季小样礼盒更具完整度。</p></div>
+        </div>
+      </div>
+
+      <div class="band" style="margin-top:2.4rem">
+        <div>
+          <h2>把清润的东方香气带回家</h2>
+          <p>帐中香金银花露提供 15ml 随身装、100ml 空间喷雾与礼盒组合，覆盖卧室、书房与差旅场景，欢迎从适合自己的一款开始。</p>
+        </div>
+        <a class="btn btn-ghost" href="#products">返回香露系列</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>帐中香金银花露</h3>
+        <p>东方花露香氛品牌，专注金银花鲜花蒸馏与帐中香调，为卧室、书房与旅途提供清润、克制、可持续日常使用的香气方案。</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#products">随身装 15ml</a></li>
+          <li><a href="#products">空间喷雾 100ml</a></li>
+          <li><a href="#products">床帐补充装 300ml</a></li>
+          <li><a href="#products">四季小样礼盒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解品牌</h3>
+        <ul>
+          <li><a href="#origin">金银花原料</a></li>
+          <li><a href="#craft">蒸馏工艺</a></li>
+          <li><a href="#scene">使用场景</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与联系</h3>
+        <ul>
+          <li><a href="#faq">选购建议</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帐中香金银花露 品牌官网</span>
+      <span>清润东方香 · 帐中香金银花露</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "帐中香金银花露",
+  "description": "帐中香金银花露是专注金银花鲜花蒸馏与帐中香调的东方花露香氛品牌，提供随身装、空间喷雾与礼盒组合。",
+  "slogan": "一室清润的东方香气",
+  "url": "https://www.zhangzhongxiang-jinyinhualu.com/",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "帐中香金银花露 随身装 15ml"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "帐中香金银花露 空间喷雾 100ml"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "帐中香金银花露 双支礼盒"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // active nav highlight
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  // toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  // like / fav
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var n = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('is-liked')){
+        likeBtn.classList.remove('is-liked');
+        n = n - 1;
+        likeBtn.textContent = '♡ 喜欢 ' + n;
+      }else{
+        likeBtn.classList.add('is-liked');
+        n = n + 1;
+        likeBtn.textContent = '♥ 已喜欢 ' + n;
+      }
+      likeBtn.setAttribute('data-count', n);
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      favBtn.classList.toggle('is-faved');
+      favBtn.textContent = favBtn.classList.contains('is-faved') ? '★ 已收藏' : '☆ 收藏';
+      toast(favBtn.classList.contains('is-faved') ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  // filter + search
+  var grid = document.getElementById('productGrid');
+  var products = Array.prototype.slice.call(grid.querySelectorAll('.product'));
+  var resultEl = document.getElementById('filterResult');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    products.forEach(function(p){
+      var tags = (p.getAttribute('data-tags') || '') + ' ' + p.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter.toLowerCase()) !== -1;
+      var matchQ = !q || tags.indexOf(q) !== -1;
+      var ok = matchTag && matchQ;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultEl.textContent = shown === 0 ? '没有匹配的产品，试试其他关键词' : ('共 ' + shown + ' 款产品');
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('is-on'); });
+      c.classList.add('is-on');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // FAQ
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('is-open');
+      if(isOpen){
+        item.classList.remove('is-open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        item.classList.add('is-open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
